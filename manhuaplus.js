@@ -23,7 +23,7 @@ function getInfo() {
     baseUrl: SITE,
     logo: SITE + '/images/matoon.png?v=2024.04.20',
     type: 'manga',
-    version: '1.0.0',
+    version: '1.0.1',
   };
 }
 
@@ -118,7 +118,6 @@ async function search(query, page, opts) {
       title: _clean(matches[i][3]),
       url: _abs(link),
       cover: cover,
-      coverHeaders: { Referer: REFERER },
       type: 'manga',
     });
   }
@@ -205,7 +204,6 @@ async function getDetail(url) {
     sourceId: SOURCE_ID,
     title: title,
     cover: cover,
-    coverHeaders: { Referer: REFERER },
     url: url,
     author: author,
     status: status,
@@ -336,7 +334,7 @@ async function getPages(chapterUrl) {
 
   var out = [];
   for (var j = 0; j < raw.length; j++) {
-    out.push({ url: raw[j].url, headers: { Referer: REFERER } });
+    out.push({ url: raw[j].url, headers: { Referer: chapterUrl } });
   }
   return out;
 }

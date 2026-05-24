@@ -1,11 +1,11 @@
 {
-  "name": "Spyou's Sozo Providers",
-  "description": "Default manga + novel sources for Sozo Read.",
+  "name": "Nom,an Sources",
+  "description": "Manghua",
   "sources": [
     {
       "id": "manhuaplus",
       "name": "ManhuaPlus",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "manga",
       "lang": "en",
       "file": "manhuaplus.js",
